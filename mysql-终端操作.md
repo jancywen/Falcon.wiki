@@ -32,7 +32,11 @@
     
     use echain;
 
-4.查看数据库中的表
+4.查看当前选中的数据库
+
+    select database();
+
+5.查看数据库中的表
 
     show tables;
 
@@ -215,4 +219,8 @@ a.id同parent_id   存在关系
 
 
 
-参考：[Mac终端操作Mysql，以及Mysql的操作](https://blog.csdn.net/ivolcano/article/details/53728161)
+参考：
+
+[Mac终端操作Mysql，以及Mysql的操作](https://blog.csdn.net/ivolcano/article/details/53728161)
+
+[Mac下使用终端操作MySQL数据库](https://blog.csdn.net/bendan233/article/details/86644293)
