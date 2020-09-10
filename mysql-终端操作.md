@@ -1,4 +1,13 @@
+### 安装
+
+[MySQL](https://dev.mysql.com/downloads/)
+
 ### 启动
+
+设置软链接
+
+    ln -s /usr/local/mysql/bin/mysql /usr/local/bin/
+
 打开终端输入
   
     mysql -u root -p
