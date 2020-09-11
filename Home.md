@@ -28,3 +28,4 @@
 参考 
 
 [关于VScode中使用C++语言调用第三方库的方法](https://blog.csdn.net/Wannna/article/details/105109375)
+[MAC下 VScode 运行 调试OpenCV 配置（完美解决）](https://blog.csdn.net/qq_22073849/article/details/88893201)
