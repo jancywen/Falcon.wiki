@@ -22,5 +22,5 @@
 
 4. 安装 mysql-connector-c++
 
-5. 安装 boost
+5. 安装 [boost](https://www.jianshu.com/p/17a5de915a55)
 
