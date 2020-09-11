@@ -24,3 +24,7 @@
 
 5. 安装 [boost](https://www.jianshu.com/p/17a5de915a55)
 
+
+参考 
+
+[关于VScode中使用C++语言调用第三方库的方法](https://blog.csdn.net/Wannna/article/details/105109375)
