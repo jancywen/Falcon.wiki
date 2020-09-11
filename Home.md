@@ -8,3 +8,19 @@
 
     // 多个文件编译
     g++ -g xxx.cpp xxx.cpp -o out
+
+
+---------
+
+### 配置环境
+
+1. 下载安装 [Visual Studio Code](https://code.visualstudio.com/)
+
+2. vscode 安装 C++ 扩展
+
+3. 安装 MySQL
+
+4. 安装 mysql-connector-c++
+
+5. 安装 boost
+
