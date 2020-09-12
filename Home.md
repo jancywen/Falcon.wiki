@@ -24,7 +24,9 @@
 
 4. 安装 [mysql-connector-c++](https://dev.mysql.com/downloads/)
 
-5. 安装 [boost](https://www.jianshu.com/p/17a5de915a55)
+5. 安装 [boost](https://www.jianshu.com/p/17a5de915a55) 
+
+    brew install boost --c++11 
 
 
 参考 
