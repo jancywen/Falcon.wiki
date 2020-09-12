@@ -1,6 +1,8 @@
 
 终端编译执行 `cpp` 文件
 
+    g++ xxx.cpp  -I 头文件路径 -L 库文件路径 -l 动态链接库
+
     $ cd /xxxx/xxx
     $ g++ -o <outname> xxx.cpp
     $ ./<outname>
