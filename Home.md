@@ -18,9 +18,9 @@
 
 2. vscode 安装 C++ 扩展
 
-3. 安装 MySQL
+3. 安装 [MySQL](https://dev.mysql.com/downloads/)
 
-4. 安装 mysql-connector-c++
+4. 安装 [mysql-connector-c++](https://dev.mysql.com/downloads/)
 
 5. 安装 [boost](https://www.jianshu.com/p/17a5de915a55)
 
