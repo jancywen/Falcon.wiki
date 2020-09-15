@@ -28,7 +28,6 @@
 要先执行
 
     sudo mount -uw /
- 
 
 ### CDK Error: unexpected message
 
@@ -39,3 +38,4 @@
 库 mysqlcppconn8 默认端口是 33060 而不是 3306，如果使用 3306 端口进行连接，就会报这样的错误。改为以下代码进行连接即可：
 
     Session sess("localhost", 33060, "root", "rootpwd");
+ 
