@@ -29,7 +29,7 @@
 
     sudo mount -uw /
 
-### CDK Error: unexpected message
+### 2.CDK Error: unexpected message
 
 在使用 MySql8.0 为 C++ 提供的库 mysqlcppconn8执行时报错
 
