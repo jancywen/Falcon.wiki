@@ -40,7 +40,15 @@
 
     show tables;
 
+
 ### 表操作
+
+- MySQL 常用的几种约束
+
+| 约束类型 | 非空约束 | 主键约束 | 唯一约束 | 默认约束 | 外键约束|
+| ------ | ------ | ------ | ------ | ------ | ------ |
+|关键字 | not null | primary key | unique | default | foreign key|
+
 1.创建一个表 echain_user
 
     create table echain_user(id int primary key not null auto_increment,name varchar(20), age int)
