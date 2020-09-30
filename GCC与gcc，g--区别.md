@@ -1,10 +1,10 @@
 首先说明：gcc 和 GCC 是两个不同的东西
 
-GCC:GNU Compiler Collection(GUN 编译器集合)，它可以编译C、C++、JAV、Fortran、Pascal、Object-C、Ada等语言。
+* GCC:GNU Compiler Collection(GUN 编译器集合)，它可以编译C、C++、JAV、Fortran、Pascal、Object-C、Ada等语言。
 
-gcc 是GCC中的GUN C Compiler（C 编译器）
+* gcc 是GCC中的GUN C Compiler（C 编译器）
 
-g++ 是GCC中的GUN C++ Compiler（C++编译器）
+* g++ 是GCC中的GUN C++ Compiler（C++编译器）
 
 就本质而言，gcc和g++并不是编译器，也不是编译器的集合，它们只是一种驱动器，根据参数中要编译的文件的类型，调用对应的GUN编译器而已，比如，用gcc编译一个c文件的话，会有以下几个步骤：
 
